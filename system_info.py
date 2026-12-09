@@ -8,4 +8,3 @@ print("Computer name:", platform.node())
 disk = shutil.disk_usage("c:\\")
 print("Free storage:", round(disk.free / (1024**3),2), "GB")
 
-#heee
